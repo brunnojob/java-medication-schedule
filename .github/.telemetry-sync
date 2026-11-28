@@ -1,4 +1,4 @@
 date=2026-11-28
-seq=24
-ts=1795892642
-scope=scheduler
+seq=25
+ts=1795892643
+scope=alert-queue
