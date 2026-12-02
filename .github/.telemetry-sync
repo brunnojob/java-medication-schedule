@@ -1,4 +1,4 @@
 date=2026-12-02
-seq=104
-ts=1796181020
-scope=dosage-window
+seq=105
+ts=1796181021
+scope=alert-queue
