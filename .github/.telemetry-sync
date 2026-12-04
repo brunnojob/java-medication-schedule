@@ -1,4 +1,4 @@
 date=2026-12-04
-seq=687
-ts=1796354978
-scope=persistence
+seq=688
+ts=1796354979
+scope=alert-queue
