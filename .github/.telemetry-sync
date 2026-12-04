@@ -1,4 +1,4 @@
 date=2026-12-04
-seq=240
-ts=1796354531
-scope=persistence
+seq=241
+ts=1796354532
+scope=dosage-window
